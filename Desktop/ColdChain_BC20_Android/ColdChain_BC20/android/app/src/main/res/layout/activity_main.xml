@@ -1,0 +1,20 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="冷链资产监测 · BC20" android:textSize="26sp" android:textStyle="bold" android:textColor="#164C67"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="请登录" android:paddingVertical="8dp"/>
+    <LinearLayout android:id="@+id/login_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <EditText android:id="@+id/server_url" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textUri" android:hint="服务器地址" android:text="http://10.0.2.2:8000/" />
+        <EditText android:id="@+id/username" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="用户名" android:inputType="text" android:text="admin"/>
+        <EditText android:id="@+id/password" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="密码" android:inputType="textPassword" />
+        <Button android:id="@+id/login" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="登录" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/devices" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="实时设备"/>
+            <Button android:id="@+id/alarms" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="预警中心"/>
+            <Button android:id="@+id/logout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="退出"/>
+        </LinearLayout>
+        <TextView android:id="@+id/summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:paddingVertical="10dp"/>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+        <Button android:id="@+id/refresh" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="立即刷新"/>
+    </LinearLayout>
+</LinearLayout>
